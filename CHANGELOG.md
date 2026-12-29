@@ -5,11 +5,11 @@ This project follows [Keep a Changelog](https://keepachangelog.com) and [Semanti
 ## [1.1.2] - 2026-12-29
 
 ## Changed
-
 - Updated the README to prepare for marketplace submission.
 
 ## [1.1.1] - 2026-12-28
 
+## Changed
 - Updated package URL to reflect the new extension name and ID.
 
 ## [1.1.0] - 2026-12-23
