@@ -2,6 +2,12 @@
 
 This project follows [Keep a Changelog](https://keepachangelog.com) and [Semantic Versioning](https://semver.org).
 
+## [1.1.2] - 2026-12-29
+
+## Changed
+
+- Updated the README to prepare for marketplace submission.
+
 ## [1.1.1] - 2026-12-28
 
 - Updated package URL to reflect the new extension name and ID.

@@ -2,9 +2,7 @@
 
 Warm dark and light themes for Visual Studio Code, built for an appealing and readable coding experience night or day.
 
-The dark theme is the hour before sunrise: a near-black charcoal sky, soft parchment text, and accents of
-ember orange, pale gold, sage and misty teal. The light theme is the same morning a little later, with
-dark coffee text on warm cream and deeper versions of each accent.
+The dark theme is the hour before sunrise: a near-black charcoal sky, soft parchment text, and accents of ember orange, pale gold, sage and misty teal. The light theme is the same morning a little later, with dark coffee text on warm cream and deeper versions of each accent.
 
 ## Predawn Ember Dark
 
@@ -21,6 +19,12 @@ dark coffee text on warm cream and deeper versions of each accent.
 Full values and their roles are in [docs/PALETTE.md](docs/PALETTE.md).
 
 ## Install
+
+### Marketplace
+
+Search for **Predawn Ember** in the [Visual Studio Code Marketplace](https://marketplace.visualstudio.com/items?itemName=predawn-ember) and click **Install**.
+
+### GitHub
 
 Download the `.vsix` from the latest GitHub release, then run:
 
