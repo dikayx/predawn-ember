@@ -2,7 +2,7 @@
   "name": "predawn-ember",
   "displayName": "Predawn Ember",
   "description": "Warm dark and light themes for Visual Studio Code. Based on the Predawn theme for Sublime Text.",
-  "version": "1.1.2",
+  "version": "1.1.3",
   "publisher": "dikayx",
   "license": "MIT",
   "repository": {
