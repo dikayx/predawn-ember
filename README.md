@@ -22,7 +22,7 @@ Full values and their roles are in [docs/PALETTE.md](docs/PALETTE.md).
 
 ### Marketplace
 
-Search for **Predawn Ember** in the [Visual Studio Code Marketplace](https://marketplace.visualstudio.com/items?itemName=predawn-ember) and click **Install**.
+Search for **Predawn Ember** in the [Visual Studio Code Marketplace](https://marketplace.visualstudio.com/items?itemName=dikayx.predawn-ember) and click **Install**.
 
 ### GitHub
 

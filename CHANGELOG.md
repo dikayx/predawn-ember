@@ -2,6 +2,12 @@
 
 This project follows [Keep a Changelog](https://keepachangelog.com) and [Semantic Versioning](https://semver.org).
 
+## [1.1.3] - 2026-12-30
+
+## Changed
+- Fixed broken marketplace link in README.
+- Changed icon design.
+
 ## [1.1.2] - 2026-12-29
 
 ## Changed
